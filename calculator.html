@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script language="javascript" type="text/javascript">
+let rice;
+let sugar;
+let wheat;
+
+var priceRice=40;
+var priceSugar=37;
+var priceWheat=20;
+
+const riceQuantity=5;
+let sugarQuantity=2;
+const wheatQuantity=8;
+
+
+let riceCost=riceQuantity*priceRice;
+console.log("Total cost of rice is " + riceCost + " ");
+let sugarCost=sugarQuantity*priceSugar;
+console.log("Total cost of sugar is " + sugarCost + "");
+let wheatCost=wheatQuantity*priceWheat;
+console.log("Total cost of wheat is " + wheatCost + "");
+
+const totalBill=riceCost+sugarCost+wheatCost;
+console.log("Total grocery bill is " + totalBill);
+
+sugarQuantity=4;
+var newSugarCost=sugarQuantity*priceSugar;
+
+var newTotalBill=riceCost+newSugarCost+wheatCost;
+console.log("Total grocery bill after updating sugar quantity is " + newTotalBill);
+
+    </script>
+</body>
+</html>
