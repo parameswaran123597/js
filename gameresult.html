@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+      let mysteryLevel = Math.floor(Math.random() * 50)+1;
+console.log("Mystery Level ="+mysteryLevel);
+
+let userInputScore = prompt("Enter your score:");
+let userScore = parseInt(userInputScore);
+console.log("User Score ="+userScore);
+
+
+      absDifference = Math.abs(mysteryLevel - userScore);
+        console.log("Absolute Difference ="+absDifference);
+
+      var sqrtUser=Math.sqrt(userScore);
+        console.log("Square Root ="+sqrtUser);
+
+      
+      const piValue=Math.PI;
+        console.log("Value of Pi ="+piValue);
+
+      let implicitMul='20' * 5;
+      console.log("Answer ="+implicitMul); 
+
+
+      var highest=Math.max(10,20,mysteryLevel);
+        var lowest=Math.min(10,20,mysteryLevel);
+        console.log("Highest ="+highest);
+        console.log("Lowest ="+lowest);
+    </script>
+    
+</body>
+</html>
