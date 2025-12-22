@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a=parseInt(prompt("Enter the value of x^2"));
+        var b=parseInt(prompt("Enter the value of x"));
+        var c=parseInt(prompt("Enter the constant"));
+
+        var temp=b*b-4*a*c;
+        let root1=(-b+Math.sqrt(temp))/(2*a);
+        let root2=(-b-Math.sqrt(temp))/(2*a);
+
+        console.log(`Roots of the equation are ${root1} and ${root2}`);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student=[
+            { name:"Renjith", score:50},
+            { name:"Sarath", score:88},
+            { name:"Sona", score:92},
+            { name:"Revathi", score:90}
+        ];
+        let listNm=student.map(myFunction);
+        console.log(listNm);
+        function myFunction(value){
+            return value.name;
+        }
+       let newrr=student.filter(myFunctions);
+       
+       console.log(newrr);
+       function myFunctions(value){
+        return value.score>60;
+       }
+var sum=student.reduce(myFunction2,0);
+console.log(sum);
+function myFunction2(total,value){
+    return total+value.score;
+}
+
+var passed=student.every(myFunction3);
+console.log(passed);
+function myFunction3(value){
+    return value.score>35;
+}
+
+var score90=student.some(myFunction4);
+console.log(score90);
+function myFunction4(value){
+    return value.score>90;
+}
+
+function myFunction5(){
+    student.sort(function(a,b){return b.score-a.score});
+    console.log(student);
+}
+
+    </script>
+    <button onclick="myFunction5()">Sorted Score</button>
+</body>
+</html>

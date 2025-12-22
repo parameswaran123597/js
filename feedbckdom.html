@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form1">
+  <input type="text" id="username" value="Paramu"><br>
+  <textarea type="text" id="userfeedback">hello</textarea><br><br>
+  <button type="button" onclick="myFunction()">Submit</button>
+</form> 
+<p id="output"></p>
+<p id="msg"></p>
+    <script>
+        function myFunction() {
+  var x = document.forms["form1"];
+  var text = "";
+  var i;
+  for (i = 0; i < x.length;i++) {
+    text += x.elements[i].value + "<br>";
+  }
+  document.getElementById("output").innerHTML=text;
+  let out= document.getElementById("output");
+  out.onmouseover= function(){
+    out.style.color="blue";
+  };
+  out.onmouseout= function(){
+    out.style.color="black";
+  };
+
+  let msg=document.getElementById("msg");
+msg.textContent="Thanks for your feedback";
+msg.style.color="green";
+
+setTimeout(function(){
+msg.textContent="";},5000);
+}
+
+
+
+
+    </script>
+</body>
+</html>

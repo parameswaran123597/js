@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="REG">My son is 12 years old. Our flat number is 45 and contact is 9847654321.</p>
+
+<p id="demo"></p>
+    <script>
+        text = document.getElementById("REG").innerHTML; 
+console.log(/[0-9]/.test(text));
+
+text1 = document.getElementById("REG").innerHTML; 
+var txt = text1.replace(/[0-9]/ig,"NUMBER");
+  document.getElementById("demo").innerHTML = txt;
+    </script>
+</body>
+</html>

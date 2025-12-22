@@ -1,0 +1,13 @@
+#win{
+    color: red;
+}
+h1{
+    color: blue;
+}
+button{
+    width: 150px;
+    padding: 20px;
+    margin-left: 500px;
+    margin-top: 180px;
+    background: yellowgreen;
+}

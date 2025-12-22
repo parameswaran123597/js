@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var op=prompt("Enter the opertor(+,-,*,/,%)");
+        let result;
+         var num1=parseInt(prompt("Enter the number"));
+        var num2=parseInt(prompt("Enter the number"));
+
+        switch(op){
+            case '+':
+            result=(num1+num2);
+            console.log(result);
+            break;
+
+            case '-':
+            result=(num1-num2);
+             console.log(result);
+            break;
+
+            case '*':
+            result=(num1*num2);
+             console.log(result);
+            break;
+
+            case '/':
+            result=(num1/num2);
+             console.log(result);
+            break;
+
+            case '%':
+            result=(num1%num2);
+             console.log(result);
+            break;
+
+            default:
+                console.log("Invlid Number");
+        }
+    </script>
+</body>
+</html>

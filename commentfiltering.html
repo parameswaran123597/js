@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+        function comment(){
+            let text="I think this movie was BAD and 100% Stupid!But the Acting was Amazing and 3 actors were great."
+            var banWords=/(bad|ugly|stupid)/ig;
+            var rplc = text.replace(banWords,"***");
+            console.log(rplc);
+            var patt1 = /\d+/g;
+            var result = text.match(patt1);
+            console.log(result);
+
+            var capLetterBegin=/[A-Z][a-zA-Z]*/g;
+            var result2 = text.match(capLetterBegin);
+            console.log(result2);
+        }
+        comment();
+    </script>
+</body>
+</html>

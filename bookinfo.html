@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Book {
+            constructor(title, author, price){
+                this.title = title;
+                this.author = author;
+                this._price = price;
+            }
+
+            getTitle(){
+                return this.title;
+            }
+
+            getAuthor(){
+                return this.author;
+            }
+
+            get price(){
+                return this._price;
+            }
+
+            set price(newPrice){
+                if(typeof newPrice === "number" && newPrice > 0){
+                    this._price = newPrice;
+                } else {
+                    console.log('Invalid Price');
+                }
+            }
+        }
+
+        const Book1 = new Book("Mahabharata","Ved Vyasa",2000);
+
+        Book1.price = 2500;
+        
+
+        Book1.price = "stribjh";
+
+
+        console.log(Book1.title+ " was written by " +Book1.author+ " and price of book is "+Book1.price);
+
+    </script>
+</body>
+</html>

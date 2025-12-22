@@ -1,0 +1,20 @@
+body{
+margin-top: 170px;
+}
+
+.container{  
+    text-align: center; 
+}
+#num1{
+    background: blueviolet;
+    line-height: 2;
+}
+#num2{
+    background: blueviolet;
+    line-height: 2;
+}
+.container button{
+    color: red;
+    width: 80px;
+    background: yellowgreen;
+}

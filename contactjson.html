@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str=`{"feedback":"There is a lot to improve in the field of security"}`;
+            try{
+                 let usableFormat=JSON.parse(str);
+                 let check=(msg)=>{
+                return /thank/i.test(msg);
+                 };
+                 if(check(usableFormat.feedback)){
+                    console.log("Positive feedback");
+                 }else{
+                    console.log("Feedback noted");
+                 }
+            }
+            catch(error){
+                console.log("Invalid format");
+            }
+    </script>
+</body>
+</html>

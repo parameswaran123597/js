@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         
+        var numStrt=parseInt(prompt("Enter the number"));
+         var numEnd=parseInt(prompt("Enter the number"));
+
+         for(let num=numStrt;num<=numEnd;num++){
+            if(num==1){
+                console.log("Number is neither Prime nor Composite");
+            }else{
+                let fact=0;
+                for(let i=1;i<=num;i++){
+            if(num%i==0){
+                fact++;
+            }
+        }
+        if(fact==2){
+            console.log("Prime numbers are "+num);
+            }
+         }
+        }
+    </script>
+</body>
+</html>

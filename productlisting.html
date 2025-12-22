@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var prodNames=["Shoes","Helmet","Gloves","Bat","Ball"];
+        var price=["1000","2500","750","3000","48"];
+
+        var prodPrice=[];
+        for(i=0;i<prodNames.length;i++){
+            prodPrice=prodPrice.concat(`Product: ${prodNames[i]} - Price: ${price[i]} <br>`);
+        }
+       document.write(prodPrice);
+        let newrr=prodPrice.filter(myFunctions);
+       
+       console.log(newrr);
+       function myFunctions(value){
+        return value.price>50;
+       }
+
+       prodPrice.push({Product: "Watermelon", Price:"100"});
+
+       console.log(prodPrice);
+    </script>
+</body>
+</html>

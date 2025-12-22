@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let noPurchse=0;
+        if(noPurchse<5){
+            let code=prompt('Enter the Product code from 1 to 3');
+            let qty=prompt('Enter the quantity');
+
+            let coden=parseInt(code);
+            let qtyn=parseInt(qty);
+
+            if(coden<1||coden>3){
+                alert("Invalid Product Code");
+            }
+            let price=0;
+            let item;
+            switch(coden){
+                case 1:
+                    product:"Apple";
+                    price:30;
+                    break;
+
+                case 2:
+                     product:"Banana";
+                     price:10;
+                     break;
+
+                case 3:
+                     product:"Mango";
+                     price:50;
+                     break;
+            }
+        }
+    </script>
+</body>
+</html>

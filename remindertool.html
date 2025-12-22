@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let input=new Date("November 9,2001");
+        let months=["January","Febru"]
+        let year=input.getFullYear();
+        console.log(year.toString());
+        let month=input.getMonth();
+        console.log(month.toString());
+        let day=input.getUTCDay();
+        console.log(day);
+var text;
+        var today=new Date();
+        let pssed=today.getFullYear()-input.getFullYear();
+        console.log(pssed);
+
+        if(year>today){
+text="It has been more than a year since that date";
+        }else{
+            text="It has been less than a year since that date";
+        }
+        console.log(text);
+    </script>
+</body>
+</html>

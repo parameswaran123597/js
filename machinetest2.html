@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+</head>
+<body>
+    <h1><marquee>Welcome to Kerala Lottery Result</marquee></h1>
+    <button class="btn btn-primary" onclick="winner()">Select Winner</button>
+    <p id="win"></p>
+    <div class="modal " id="myModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title">Lottery Winner</h4>
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+        </div>
+        <div class="modal-body" id="modalbody">         
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        </div>
+        </div>
+    </div>
+  </div>
+    <script>
+    const ticketnum=[101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140];
+    
+        function winner(){
+            let rand=Math.floor(Math.random()*ticketnum.length);
+
+            let selected=ticketnum[rand];
+
+            console.log("Winner is :"+selected);
+            document.getElementById("win").style.color = "red";
+            document.getElementById("win").innerHTML="Winner is :"+selected;
+
+            document.getElementById("modalbody").innerHTML="Winner is :"+selected;
+            let modal=new bootstrap.Modal(document.getElementById("myModal"));
+            modal.show();
+        }
+    </script>
+</body>
+</html>

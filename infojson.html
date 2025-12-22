@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let userInfo=`{"name":"Smriti","email":"smriti18@1995","message":"I am the vice-captain of Indian Women's Cricket Team."}`;
+        try{  
+        var strObj=JSON.parse(userInfo);
+            let function1=(info)=>{
+                    console.log(`Message received from ${info.name }`);
+            };
+            function1(strObj);
+
+            }
+            catch(error){
+                console.log("Invalid format");
+            }
+    </script>
+</body>
+</html>

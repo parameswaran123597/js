@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let validAttempts=0;
+        let chance=5;
+
+        while(validAttempts<chance){
+            let userIp= prompt('Enter the number between 1 and 5');
+            let num=parseInt(userIp);
+             
+            if( num<1 || num>5){
+                document.write("Invalid Input <br>");
+                continue;
+            }
+            validAttempts++;
+
+            let numWrds;
+       switch(num){
+            case 1:
+                    numWrds='One';
+                    break;
+             case 2:
+                    numWrds='Two';
+                    break;
+             case 3:
+                    numWrds='Three';
+                    break;
+             case 4:
+                    numWrds='Four';
+                    break;
+
+             case 5:  
+                    numWrds='Five';
+                    break;
+
+             default:
+                    numWrds='Invalid';
+                        
+                  }
+
+                document.write(numWrds +"<br>");               
+                
+        if(num==3){
+                document.write("You guessed it right! <br>");
+                 break;
+        }else{
+                document.write("Wrong guess. Try again. <br>");
+       }
+    
+}
+if(validAttempts==chance){
+    document.write("Game Over <br>");
+}
+
+    </script>
+</body>
+</html>

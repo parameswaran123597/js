@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script language="javascript" type="text/javascript">
+let order={
+    itemName:"Cricket Kit",
+    isDelivered:true,
+    daysSinceDelivery:6,
+};
+
+function checkReturnEligibility(){
+    let isDelivered=order.isDelivered;
+    let daysSinceDelivery=order.daysSinceDelivery <=7;
+
+
+let cond=(isDelivered && daysSinceDelivery) ? "EligibleforReturn" : "ReturnPeriodExpired";
+document.write(cond);
+}
+
+    </script>
+    <button onclick="checkReturnEligibility()">Check Return Eligibility</button>
+</body>
+</html>
